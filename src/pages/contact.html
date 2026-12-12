@@ -1,0 +1,47 @@
+title: Contact SSP Engineering Services | Request a consultation
+desc: Tell SSP Engineering Services what your project needs — inspection, consultancy, technical manpower or training. India · UAE · Global projects.
+---
+<section class="page-hero" style="padding-bottom:30px">
+  <div class="grid-bg"></div>
+  <div class="wrap" style="position:relative">
+    <div class="crumbs" data-hero-fade><a href="index.html">Home</a> / Contact</div>
+    <h1 class="h-xl" data-hero-title>Tell us what your project needs.</h1>
+    <p class="lead" data-hero-fade>Share your inspection, consultancy, training or manpower requirement. We'll help identify the right service path.</p>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:50px;padding-bottom:0">
+  <div class="wrap contact-grid">
+    <div>
+      <span class="kicker">Start a conversation</span>
+      <h2 class="h-md" style="margin:20px 0 14px" data-split>Project support begins with a clear brief.</h2>
+      <div class="c-item" data-reveal><div class="c-item__ico">{{ICON:mail}}</div><div><small>Email</small><a href="mailto:{{email}}">{{email}}</a></div></div>
+      <div class="c-item" data-reveal><div class="c-item__ico">{{ICON:phone}}</div><div><small>Phone</small><a href="tel:{{phone_href}}">{{phone}}</a></div></div>
+      <div class="c-item" data-reveal><div class="c-item__ico">{{ICON:globe}}</div><div><small>Coverage</small><span>India · UAE · Global projects</span></div></div>
+      <div class="c-item" data-reveal><div class="c-item__ico">{{ICON:pin}}</div><div><small>Active regions</small><span>Pondicherry · Cuddalore · Chennai</span></div></div>
+    </div>
+
+    <div class="form" data-reveal>
+      <form data-enquiry data-to="{{email}}" novalidate>
+        <div class="form__row">
+          <div class="field"><label for="f-name">Name *</label><input id="f-name" name="name" required autocomplete="name"></div>
+          <div class="field"><label for="f-company">Company</label><input id="f-company" name="company" autocomplete="organization"></div>
+        </div>
+        <div class="form__row">
+          <div class="field"><label for="f-phone">Phone *</label><input id="f-phone" name="phone" type="tel" required autocomplete="tel"></div>
+          <div class="field"><label for="f-email">Email *</label><input id="f-email" name="email" type="email" required autocomplete="email"></div>
+        </div>
+        <div class="field"><label for="f-service">Service</label>
+          <select id="f-service" name="service">
+            <option>Inspection &amp; Testing</option><option>Engineering Consultancy</option><option>Technical Manpower</option><option>Corporate Training</option><option>Not sure yet</option>
+          </select>
+        </div>
+        <div class="field"><label for="f-msg">Project requirement *</label><textarea id="f-msg" name="message" required placeholder="Scope, location, timeline, standards…"></textarea></div>
+        <input type="text" name="website" tabindex="-1" autocomplete="off" class="sr-only" aria-hidden="true">
+        <p class="form__note">Your details will only be used to respond to this enquiry.</p>
+        <button class="btn btn-green" type="submit">Submit enquiry <span class="arr">{{ICON:arrow}}</span></button>
+        <div class="form__ok" role="status">Thanks — your email app has opened with the enquiry ready to send.</div>
+      </form>
+    </div>
+  </div>
+</section>
