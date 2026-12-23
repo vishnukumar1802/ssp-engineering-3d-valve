@@ -689,3 +689,10 @@ h1, h2, h3, h4 { font-weight: 600; font-stretch: 100%; line-height: 1.15; letter
 .page-hero h1 { max-width: 20ch; }
 .footer__big { display: none; }
 .footer__bottom { margin-top: 30px; }
+
+/* tablet widths: main photo spans the full column, in line with the text */
+@media (min-width: 561px) and (max-width: 1100px) {
+  .hero__visual { max-width: none; margin-left: 0; aspect-ratio: 16/10; }
+  .ascan { left: 24px; bottom: 24px; }
+  .badge-float { right: 24px; top: 24px; }
+}
