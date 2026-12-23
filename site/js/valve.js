@@ -42,7 +42,7 @@ function init() {
   const valve = new THREE.Group(); scene.add(valve);
 
   /* ---------- materials & helpers ---------- */
-  const ORANGE = new THREE.Color('#f5901e');
+  const ORANGE = new THREE.Color('#fc7800');
   const groups = {};
   function group(name, part, off, spinAxis) {
     const g = new THREE.Group();
@@ -78,7 +78,7 @@ function init() {
   const bodyAnchor = anchor(body, [0.98, -0.42, 0.38]);
 
   /* ---------- flanged joints: mating pipes, gaskets, bolting (part 1: Consultancy) ---------- */
-  const pipeM = mat('#8c959a', 0.88, 0.3), gasketM = mat('#f5901e', 0.05, 0.55), boltM = mat('#3b4043', 0.75, 0.42);
+  const pipeM = mat('#8c959a', 0.88, 0.3), gasketM = mat('#fc7800', 0.05, 0.5), boltM = mat('#3b4043', 0.75, 0.42);
   const boltAnchors = [];
   [-1, 1].forEach(sd => {
     const P = group('pipe' + sd, 1, [1.7 * sd, 0, 0]);
@@ -102,7 +102,7 @@ function init() {
   add(stem, cylY(0.07, 0.07, 2.1, 24), mat('#cfd6da', 1, 0.14), [0, 1.95, 0]);
   const wheel = group('wheel', 2, [0, 2.5, 0], 'y');
   wheel.obj.position.y = 2.75; wheel.base = 2.75;
-  const wheelM = mat('#009100', 0.25, 0.42);
+  const wheelM = mat('#009000', 0.25, 0.42);
   const rimMesh = add(wheel, new THREE.TorusGeometry(0.72, 0.07, 20, 96), wheelM); rimMesh.rotation.x = Math.PI / 2;
   add(wheel, cylY(0.14, 0.14, 0.18, 32), wheelM);
   add(wheel, new THREE.BoxGeometry(1.44, 0.06, 0.08), wheelM);
@@ -132,7 +132,7 @@ function init() {
   /* ---------- soft floor shadow + inspection ring ---------- */
   const sc = document.createElement('canvas'); sc.width = sc.height = 256;
   const sctx = sc.getContext('2d'); const grd = sctx.createRadialGradient(128, 128, 0, 128, 128, 128);
-  grd.addColorStop(0, 'rgba(13,20,16,.38)'); grd.addColorStop(1, 'rgba(13,20,16,0)'); sctx.fillStyle = grd; sctx.fillRect(0, 0, 256, 256);
+  grd.addColorStop(0, 'rgba(16,48,24,.38)'); grd.addColorStop(1, 'rgba(16,48,24,0)'); sctx.fillStyle = grd; sctx.fillRect(0, 0, 256, 256);
   const shadowM = new THREE.MeshBasicMaterial({ map: new THREE.CanvasTexture(sc), transparent: true, depthWrite: false });
   const shadow = new THREE.Mesh(new THREE.PlaneGeometry(8.5, 3.2), shadowM); shadow.rotation.x = -Math.PI / 2; shadow.position.y = -1.22; valve.add(shadow);
 

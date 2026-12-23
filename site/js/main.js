@@ -47,12 +47,12 @@
       const flaw = Math.max(0, 1 - Math.abs(phase - 0.47) / 0.09);
       ctx.clearRect(0, 0, W, H);
       // grid
-      ctx.strokeStyle = 'rgba(255,255,255,.06)'; ctx.lineWidth = 1;
+      ctx.strokeStyle = 'rgba(0,144,0,.12)'; ctx.lineWidth = 1;
       for (let i = 1; i < 10; i++) { const x = W * i / 10; ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(x, H); ctx.stroke(); }
       for (let j = 1; j < 4; j++) { const y = H * j / 4; ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(W, y); ctx.stroke(); }
       // gate
       const gx = W * .38, gw = W * .2, gy = base - H * .55;
-      ctx.strokeStyle = flaw > .3 ? '#f5901e' : 'rgba(245,144,30,.35)';
+      ctx.strokeStyle = flaw > .3 ? '#fc7800' : 'rgba(16,48,24,.3)';
       ctx.setLineDash([4, 3]); ctx.beginPath(); ctx.moveTo(gx, gy); ctx.lineTo(gx + gw, gy); ctx.stroke(); ctx.setLineDash([]);
       // signal
       ctx.beginPath();
@@ -65,11 +65,11 @@
         const y = base - Math.abs(a) * (H / 80);
         px === 0 ? ctx.moveTo(px, y) : ctx.lineTo(px, y);
       }
-      ctx.strokeStyle = '#7bd67b'; ctx.lineWidth = 1.4; ctx.shadowColor = '#3cdc3c'; ctx.shadowBlur = 6; ctx.stroke(); ctx.shadowBlur = 0;
+      ctx.strokeStyle = '#009000'; ctx.lineWidth = 1.6; ctx.shadowColor = '#9bd79b'; ctx.shadowBlur = 6; ctx.stroke(); ctx.shadowBlur = 0;
       if (label) {
         const hit = flaw > .3;
         label.textContent = hit ? 'Indication · gate A' : 'Scanning…';
-        label.style.color = hit ? '#f5901e' : '';
+        label.style.color = hit ? '#b34f00' : '';
         if (depth) depth.textContent = hit ? '18.4 mm' : '— mm';
       }
       requestAnimationFrame(draw);

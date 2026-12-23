@@ -63,7 +63,7 @@ HEAD = """<!DOCTYPE html>
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{desc}">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#009100">
+<meta name="theme-color" content="#009000">
 <link rel="icon" href="assets/img/favicon.png">
 <script>document.documentElement.classList.add('js')</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -98,7 +98,7 @@ def header(active):
 </header>
 <div class="mobile-menu">
   <ul>{mlinks}</ul>
-  <div><p class="mono" style="color:#93a39a">{SITE['email']}<br>{SITE['phone']}</p></div>
+  <div><p class="mono" style="color:#4d5b51">{SITE['email']}<br>{SITE['phone']}</p></div>
 </div>
 <main>
 """
